@@ -11,7 +11,7 @@ request_count = 0
 @app.route('/', methods=['GET'])
 def home():
     response = {
-        "message": "Welcome to the Flask API!",
+        "message": "Welcome to the Flask world API!",
         "version": "1.0"
     }
     return jsonify(response), 200
