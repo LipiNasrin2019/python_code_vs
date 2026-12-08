@@ -17,7 +17,7 @@ def get_books():
     if author:
         result=[b for b in result if b["author"].lower()==author.lower()]
         if not result:
-            return jsonify({"message":"No books found for this author new "})
+            return jsonify({"message":"No books found for this author new 1"})
 
 
     return jsonify (result),200

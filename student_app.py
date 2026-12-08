@@ -35,7 +35,7 @@ def setup():
         ''')
         conn.commit()
         cursor.close()
-        return jsonify({'message': 'Students table created successfully new'})
+        return jsonify({'message': 'Students table created successfully new 1'})
     except psycopg2.Error as e:
         return jsonify({'error': str(e)}), 500
     finally:
